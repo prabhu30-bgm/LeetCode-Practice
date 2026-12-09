@@ -1,21 +1,16 @@
 class Solution {
-    public int subarraySum(int[] nums, int k) 
-    {
-        HashMap<Integer, Integer> prefixCount = new HashMap<>();
-        prefixCount.put(0, 1); 
+    public int subarraySum(int[] nums, int k) {
+        int count = 0;
 
-        int currentSum = 0;
-        int totalSubarrays = 0;
-
-        for (int num : nums) 
-        {
-            currentSum += num;
-            if (prefixCount.containsKey(currentSum - k)) 
-            {
-                totalSubarrays += prefixCount.get(currentSum - k);
+        for (int i = 0; i < nums.length; i++) {
+            int sum = 0;
+            for (int j = i; j < nums.length; j++) {
+                sum += nums[j];
+                if (sum == k) {
+                    count++;
+                }
             }
-            prefixCount.put(currentSum, prefixCount.getOrDefault(currentSum, 0) + 1);
         }
-        return totalSubarrays;
+        return count;
     }
 }
