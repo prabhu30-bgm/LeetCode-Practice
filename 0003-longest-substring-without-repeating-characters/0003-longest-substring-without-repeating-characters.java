@@ -17,10 +17,7 @@ class Solution {
                 Set.add(s.charAt(j));
                 count++;
 
-                if(count > maxCount)
-                {
-                    maxCount = count;
-                }
+                maxCount = Math.max(count, maxCount);
             }
         }
         return maxCount;
