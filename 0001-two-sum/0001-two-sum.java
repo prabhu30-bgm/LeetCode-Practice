@@ -10,19 +10,20 @@ class Solution {
         //         }
         //     }
         // }
-        // return new int[] {};
+        // return new int[] {-1,-1};
 
-        HashMap <Integer, Integer> saw = new HashMap<>();
+        HashMap <Integer, Integer> seen = new HashMap<>();
+
         for(int i = 0; i < nums.length; i++)
         {
-            int sum = target - nums[i];
+            int num = target - nums[i];
 
-            if(saw.containsKey(sum))
+            if(seen.containsKey(num))
             {
-                return new int[] { saw.get(sum), i };
+                return new int[]{seen.get(num), i};
             }
-            saw.put(nums[i], i);
+            seen.put(nums[i], i);
         }
-        return new int[] {-1,-1};
+        return new int[]{-1,-1};
     }
 }
