@@ -2,19 +2,19 @@ class Solution {
     public long maxProduct(int[] nums) {
         long MaxNum1 = 0, MaxNum2 = 0;
 
-        for(int num : nums)
+        for(long num : nums)
         {
-            long finalValue = Math.abs((long)num);
-            if(finalValue > MaxNum1)
+            long AbsNum = Math.abs((long)num);
+            if(AbsNum > MaxNum1)
             {
                 MaxNum2 = MaxNum1;
-                MaxNum1 = finalValue;
+                MaxNum1 = AbsNum;
             }
-            else if(finalValue > MaxNum2)
+            else if(AbsNum > MaxNum2)
             {
-                MaxNum2 = finalValue;
+                MaxNum2 = AbsNum;
             }
         }
-        return MaxNum1 * MaxNum2 * 100_000L;
+        return MaxNum2 * MaxNum1 * 100_000L;
     }
 }
