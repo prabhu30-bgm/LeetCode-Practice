@@ -418,15 +418,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0547-number-of-provinces) |
 | [1267-count-servers-that-communicate](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/1267-count-servers-that-communicate) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0547-number-of-provinces) |
 | [1267-count-servers-that-communicate](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/1267-count-servers-that-communicate) |
 ## Union-Find
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0128-longest-consecutive-sequence) |
+| [0547-number-of-provinces](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0547-number-of-provinces) |
 | [1267-count-servers-that-communicate](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/1267-count-servers-that-communicate) |
 ## Quicksort
 |  |
@@ -453,4 +456,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0287-find-the-duplicate-number) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
