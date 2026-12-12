@@ -1,34 +1,32 @@
 class Solution {
     public int numIslands(char[][] grid) {
-        int islands = 0;
-        if(grid == null || grid.length == 0)
-            return 0;
+        int row = grid.length, col = grid[0].length, islands = 0;
 
-        for(int r = 0; r < grid.length; r++)
+        for(int r = 0; r < row; r++)
         {
-            for(int c = 0; c < grid[0].length; c++)
+            for(int c = 0; c < col; c++)
             {
                 if(grid[r][c] == '1')
                 {
+                    dfs(grid,r,c);
                     islands++;
-                    dfs(grid, r, c);
                 }
             }
         }
         return islands;
     }
-
-    public void dfs(char[][] grid,int r, int c)
+    public void dfs(char[][] grid, int r, int c)
     {
-        if(r < 0 || r >= grid.length || c < 0 || c >= grid[0].length || grid[r][c] == '0')
-            return;
+        int row = grid.length, col = grid[0].length;
 
+        if(r < 0 || r >= row || c < 0 || c >= col || grid[r][c] == '0')
+            return;
+        
         grid[r][c] = '0';
 
-        dfs(grid, r - 1, c);
-        dfs(grid, r + 1, c);
-        dfs(grid, r, c - 1);
-        dfs(grid, r, c + 1);
-        
+        dfs(grid,r - 1, c);
+        dfs(grid,r + 1, c);
+        dfs(grid,r, c - 1);
+        dfs(grid,r, c + 1);
     }
 }
