@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0389-find-the-difference) |
+| [0424-longest-repeating-character-replacement](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0621-task-scheduler) |
 | [0740-delete-and-earn](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0740-delete-and-earn) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0171-excel-sheet-column-number) |
 | [0344-reverse-string](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0389-find-the-difference) |
+| [0424-longest-repeating-character-replacement](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0459-repeated-substring-pattern](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0459-repeated-substring-pattern) |
 | [0520-detect-capital](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -351,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0239-sliding-window-maximum) |
+| [0424-longest-repeating-character-replacement](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0424-longest-repeating-character-replacement) |
 | [3364-minimum-positive-sum-subarray](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/3364-minimum-positive-sum-subarray) |
 ## Divide and Conquer
 |  |
