@@ -7,7 +7,9 @@ class Solution {
             minValue.offer(num);
 
             if(minValue.size() > k)
+            {
                 minValue.poll();
+            }
         }
         return minValue.peek();
     }
