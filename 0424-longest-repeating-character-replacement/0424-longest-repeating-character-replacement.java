@@ -3,17 +3,17 @@ class Solution {
         int[] freq = new int[26];
         int maxFreq = 0, maxLen = 0, left = 0;
 
-        for(int right = 0; right < s.length(); right++)
+        for(int i = 0; i < s.length(); i++)
         {
-            freq[s.charAt(right)- 'A']++;
-            maxFreq = Math.max(maxFreq, freq[s.charAt(right)- 'A']);
+            freq[s.charAt(i)- 'A']++;
+            maxFreq = Math.max(maxFreq,freq[s.charAt(i)- 'A']);
 
-            while((right - left + 1) - maxFreq > k)
+            while((i-left+1)-maxFreq > k)
             {
                 freq[s.charAt(left)- 'A']--;
                 left++;
             }
-            maxLen = Math.max(maxLen, right-left+1);
+            maxLen = Math.max(maxLen, i - left + 1);
         }
         return maxLen;
     }
