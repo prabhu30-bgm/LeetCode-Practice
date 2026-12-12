@@ -4,7 +4,7 @@ class Solution {
 
         if(nums.length == 0)
             return 0;
-            
+
         for(int i = 0; i < nums.length - 1; i++)
         {
             currentEnd = Math.max(currentEnd, nums[i] + i);
@@ -15,7 +15,7 @@ class Solution {
                 jumps++;
             }
 
-            if(LastIndex == nums.length - 1)
+            if(LastIndex >= nums.length - 1)
                 break;
         }
         return jumps;
