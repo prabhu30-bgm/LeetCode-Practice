@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0389-find-the-difference) |
 | [0560-subarray-sum-equals-k](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0621-task-scheduler) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0287-find-the-duplicate-number) |
+| [0347-top-k-frequent-elements](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0414-third-maximum-number](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0414-third-maximum-number) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -290,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0414-third-maximum-number) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -353,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0190-reverse-bits](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0918-maximum-sum-circular-subarray](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0918-maximum-sum-circular-subarray) |
 ## Number Theory
 |  |
@@ -371,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0621-task-scheduler) |
 | [1267-count-servers-that-communicate](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/1267-count-servers-that-communicate) |
 | [1512-number-of-good-pairs](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/1512-number-of-good-pairs) |
@@ -394,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0621-task-scheduler) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Greedy
@@ -457,6 +463,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0347-top-k-frequent-elements) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -465,4 +472,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0547-number-of-provinces) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
