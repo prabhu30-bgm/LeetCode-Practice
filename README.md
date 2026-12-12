@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0041-first-missing-positive) |
+| [0045-jump-game-ii](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0054-spiral-matrix) |
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0005-longest-palindromic-substring) |
+| [0045-jump-game-ii](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -375,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0045-jump-game-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/prabhu30-bgm/LeetCode-Practice/tree/master/2567-minimum-score-by-changing-two-elements) |
